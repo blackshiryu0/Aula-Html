@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout com Flexbox</title>
+    
+    <style>
+        
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; }
+        header, footer { background-color: #333; padding: 20px; color: white; }
+        footer { text-align: center; margin-top: 40px; }
+        .card { background-color: white; padding: 20px; border: 1px solid #ccc; border-radius: 5px; }
+        a { color: white; text-decoration: none; font-weight: bold; }
+
+        
+        
+        nav {
+            display: flex; 
+            justify-content: space-between; 
+        }
+
+        
+        main {
+            display: flex;
+            gap: 20px; 
+            padding: 20px; 
+        }
+
+        
+        .card {
+            flex: 1; 
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Sobre Nós</a>
+            <a href="#">Serviços</a>
+            <a href="#">Contactos</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Card 1</h2>
+            <p></p>
+        </div>
+        
+        <div class="card">
+            <h2>Card 2</h2>
+            <p></p>
+        </div>
+        
+        <div class="card">
+            <h2>Card 3</h2>
+            <p></p>
+        </div>
+    </main>
+
+    <footer>
+        <p></p>
+    </footer>
+
+</body>
+</html>
